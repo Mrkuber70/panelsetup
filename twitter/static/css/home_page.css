@@ -1,0 +1,19 @@
+
+body{
+    background-image: url(../images/ind.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+
+#name{
+    position: absolute;
+    bottom: 50px;
+    left: 20px;
+    width: 20%;
+    text-decoration: none;
+    
+}
+#name a{
+    text-decoration: none;  
+    color: white;
+}
